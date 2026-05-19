@@ -1,0 +1,23 @@
+@layer reset, base, tokens, recipes, utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 50% 0%, #1a0a2e 0%, #000 70%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(170, 59, 255, 0.3);
+  color: #f3f4f6;
+}
