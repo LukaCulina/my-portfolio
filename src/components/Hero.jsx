@@ -116,12 +116,16 @@ function Hero() {
               className={css({
                 fontFamily: 'heading',
                 fontSize: { base: 'h1-mobile', md: 'h1' },
-                fontWeight: 500,
-                color: 'text-h',
+                fontWeight: 700,
                 letterSpacing: 'h1',
                 lineHeight: '1.1',
                 textAlign: 'center',
                 m: 0,
+                background: 'linear-gradient(135deg, #c084fc, #7c3aed, #6366f1)',
+                backgroundClip: 'text',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                color: 'transparent',
               })}
             >
               Luka Čulina
